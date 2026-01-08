@@ -1,0 +1,162 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Chiron GoRound TC", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+
+header {
+    background-color: #c4c4c4;
+    width: 100%;
+    padding: 1rem;
+}
+
+header h1{
+    font-size: 2.5rem;
+}
+
+header h1 i{
+    font-size: 3rem;
+}
+
+nav {
+    background-color: #312f2f;
+}
+
+nav ul {
+    display: flex;
+    padding-left: 1rem;
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    padding: 0.5rem 0.75rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #c4c4c4;
+    font-size: 1.25rem;
+}
+
+nav ul li a:hover {
+    color: #312f2f;
+    background-color: #c4c4c4;
+}
+
+section.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+section.left{
+    padding: 2rem;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 350px;
+    overflow-wrap: break-word;
+}
+
+#curve_chart{
+    width: 60vw;
+    height: 40vh;
+}
+
+section.right{
+    padding: 2rem;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 350px;
+    overflow-wrap: break-word;
+}
+section.right h5{
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+.map{
+    border:2px solid #312f2f;
+    border-radius: 10%;
+}
+
+@media(max-width:768px){
+    section.container{
+        flex-direction: column;
+    }
+    nav ul{
+        width: 30vw;
+        padding: 0.25rem;
+    }
+    nav ul li a{
+        font-size: 1rem;
+    }
+    section.container section.left #curve_chart{
+        width: 80vw;
+        height: 50vh;
+    }
+    #curve_chart{
+    width: 60vw;
+    height: 40vh;
+}
+}
+.content{
+    border-radius: 20px;
+    margin: 50px;
+    padding: 10px;
+}
+.hr11{
+    width: auto;
+}
+
+.img_in{
+    width: 50vw;
+    height:15vh;
+}
+
+.information a{
+    text-decoration: none;
+    color: #312f2f;
+}
+
+.information a:hover{
+    color: rgb(243, 168, 55);
+}
+
+.picture{
+    width: 80vw;
+}
+
+.author-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px; 
+}
+.author-header h2 {
+    margin: 0;
+}
+
+.ferret1{
+    width: 50vw;
+    border:2px solid #312f2f;
+    border-radius: 10%;
+    float: left;
+    margin-right: 20px;
+}
+.ferret2{
+    width: 35vw;
+    border:2px solid #312f2f;
+    border-radius: 10%;
+}
+
+.ferreta {
+    text-decoration: none;
+    color: #8b5656;
+}
+.ferreta:hover{
+    color: #9b9547;
+}
